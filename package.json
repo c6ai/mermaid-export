@@ -79,7 +79,7 @@
         "mermaid.cli": "^0.5.1"
     },
     "devDependencies": {
-        "vscode": "^1.0.0"
+        "vscode": "^1.1.37"
     },
     "__metadata": {
         "id": "ad521f2a-72b5-40e3-b753-7e074a84f90b",
